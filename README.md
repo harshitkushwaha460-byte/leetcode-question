@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0931-minimum-falling-path-sum](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/0931-minimum-falling-path-sum) |
 | [1049-last-stone-weight-ii](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/1049-last-stone-weight-ii) |
 | [1463-cherry-pickup-ii](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/1463-cherry-pickup-ii) |
+| [2206-divide-array-into-equal-pairs](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/2206-divide-array-into-equal-pairs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -30,4 +31,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/0416-partition-equal-subset-sum) |
 | [1049-last-stone-weight-ii](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/1049-last-stone-weight-ii) |
+## Hash Table
+|  |
+| ------- |
+| [2206-divide-array-into-equal-pairs](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/2206-divide-array-into-equal-pairs) |
+## Bit Manipulation
+|  |
+| ------- |
+| [2206-divide-array-into-equal-pairs](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/2206-divide-array-into-equal-pairs) |
+## Counting
+|  |
+| ------- |
+| [2206-divide-array-into-equal-pairs](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/2206-divide-array-into-equal-pairs) |
 <!---LeetCode Topics End-->
