@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/0416-partition-equal-subset-sum) |
 | [0931-minimum-falling-path-sum](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/0931-minimum-falling-path-sum) |
 | [1049-last-stone-weight-ii](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/1049-last-stone-weight-ii) |
@@ -12,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/0416-partition-equal-subset-sum) |
 | [0931-minimum-falling-path-sum](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/0931-minimum-falling-path-sum) |
 | [1049-last-stone-weight-ii](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/1049-last-stone-weight-ii) |
@@ -24,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/0416-partition-equal-subset-sum) |
 | [1049-last-stone-weight-ii](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/1049-last-stone-weight-ii) |
 ## 0-1 Knapsack
@@ -43,4 +46,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2206-divide-array-into-equal-pairs](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/2206-divide-array-into-equal-pairs) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
