@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0518-coin-change-ii](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/0518-coin-change-ii) |
 | [0931-minimum-falling-path-sum](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/0931-minimum-falling-path-sum) |
 | [1049-last-stone-weight-ii](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/1049-last-stone-weight-ii) |
+| [1143-longest-common-subsequence](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/1143-longest-common-subsequence) |
 | [1463-cherry-pickup-ii](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/1463-cherry-pickup-ii) |
 ## Matrix
 |  |
@@ -66,4 +67,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/0494-target-sum) |
+## String
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/1143-longest-common-subsequence) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
