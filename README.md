@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0115-distinct-subsequences](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/0115-distinct-subsequences) |
 | [0322-coin-change](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/0494-target-sum) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0115-distinct-subsequences](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/0115-distinct-subsequences) |
 | [0516-longest-palindromic-subsequence](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/0516-longest-palindromic-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/0583-delete-operation-for-two-strings) |
 | [1092-shortest-common-supersequence](https://github.com/harshitkushwaha460-byte/leetcode-question/tree/master/1092-shortest-common-supersequence) |
