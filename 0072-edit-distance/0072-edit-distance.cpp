@@ -10,7 +10,7 @@ public:
         if(s1[i-1]==s2[j-1]){
             return dp[i][j]= helper(i-1,j-1,s1,s2,dp);
         }
-        return dp[i][j]=1+min(helper(i-1,j,s1,s2,dp),min(helper(i,j-1,s1,s2,dp),helper(i-1,j-1,s1,s2,dp)));
+        return dp[i][j]=1+min(helper(i-1,j,s1,s2,dp),min(helper(i,j-1,s1,s2,dp),helper(i-1,j-1,s1,s2,dp)));//(delete,insert,replace)
     }
     int minDistance(string word1, string word2) {
         int n=word1.size();
